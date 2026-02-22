@@ -1,0 +1,6 @@
+{
+  "name": "music-genre-lastfm-utils",
+  "version": "1.0.0",
+  "description": "Shared Last.fm tag lookup utilities for music-genre-ator",
+  "main": "index.js"
+}
